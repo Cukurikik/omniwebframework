@@ -1,0 +1,107 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #002FA7;
+  --font-cabinet: 'Cabinet Grotesk', sans-serif;
+  --font-satoshi: 'Satoshi', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+}
+
+:root {
+  background-color: #040405;
+  color: #f4f4f5;
+}
+
+body {
+  background-color: #040405;
+  color: #f4f4f5;
+  font-family: 'Satoshi', sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+h1, h2, h3, h4, h5, h6, .font-heading {
+  font-family: 'Cabinet Grotesk', sans-serif;
+}
+
+.font-mono {
+  font-family: 'JetBrains Mono', monospace;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #040405;
+}
+::-webkit-scrollbar-thumb {
+  background: #27272a;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #002FA7;
+}
+
+/* Structural elements */
+.brutal-border {
+  border: 1px solid #27272a;
+}
+
+.brutal-box {
+  background: #09090b;
+  border: 1px solid #27272a;
+}
+
+.omni-blue-bg {
+  background-color: #002FA7;
+  color: white;
+}
+
+.omni-blue-text {
+  color: #002FA7;
+}
+
+.glow-blue {
+  box-shadow: 0 0 80px -20px rgba(0, 47, 167, 0.5);
+}
+
+.terminal-header {
+  height: 28px;
+  background: #09090b;
+  border-bottom: 1px solid #27272a;
+  border-top-left-radius: 4px;
+  border-top-right-radius: 4px;
+  display: flex;
+  align-items: center;
+  padding: 0 12px;
+  gap: 6px;
+}
+
+.dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+}
+.dot-red { background: #3f3f46; }
+.dot-yellow { background: #3f3f46; }
+.dot-green { background: #3f3f46; }
+
+/* Subtle inner pulse for the blue brand */
+@keyframes bluePulse {
+  0% { text-shadow: 0 0 20px rgba(0, 47, 167, 0); }
+  50% { text-shadow: 0 0 40px rgba(0, 47, 167, 0.8); }
+  100% { text-shadow: 0 0 20px rgba(0, 47, 167, 0); }
+}
+
+.text-glow {
+  animation: bluePulse 4s ease-in-out infinite;
+}
+
+/* Custom utility for the main title gradient if needed, though we prefer flat saturated color */
+.blueprint-pattern {
+  background-image: linear-gradient(#27272a 1px, transparent 1px), linear-gradient(90deg, #27272a 1px, transparent 1px);
+  background-size: 30px 30px;
+  background-position: center center;
+}
